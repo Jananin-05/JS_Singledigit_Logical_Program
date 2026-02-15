@@ -1,0 +1,18 @@
+<script>
+    let n=153;
+    let a=n;
+    let sum=0;
+
+    while(n>0){
+        rem=n%10;
+        sum=sum+rem*rem*rem;
+        n=parseInt(n/10);
+    }
+
+    if(a==sum){
+        document.write(a + " is a Armstrong Number")
+    }
+    else{
+        document.write(a + " is not a Armstrong Number")
+    }
+</script>

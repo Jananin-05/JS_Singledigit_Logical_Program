@@ -1,0 +1,16 @@
+<script>
+    let n=parseInt(prompt("Enter the number: "));
+    let F=0;
+    let L=1; 
+    document.write("Fibonacci series of the number is ")
+    document.write(F +" ");
+    document.write(L +" ");
+
+    for(let i=1; i<=n; i++){
+        sum=F+L;
+        document.write(sum +" ");
+        F=L;
+        L=sum;
+    }
+
+</script>
